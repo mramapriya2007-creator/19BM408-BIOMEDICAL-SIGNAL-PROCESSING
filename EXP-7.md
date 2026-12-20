@@ -38,8 +38,11 @@ h(n)=h_d (n)⋅w(n)
 6.	Plot frequency response
 
 # MATLAB CODE :
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/81c6c8ba-fef7-469f-a8e0-ebcbe38dc15a" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/9a7da7b9-158c-43ae-abaa-db4e6ef67fec" />
 
 # OUTPUT GRAPH :
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/b13fe972-307f-4a16-87c4-4780dfabdb76" />
 
 # RESULT :
 The FIR filter was designed using Rectangular window.
